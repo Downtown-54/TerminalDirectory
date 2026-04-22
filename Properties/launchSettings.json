@@ -1,0 +1,13 @@
+{
+  "profiles": {
+    "TerminalDirectory": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "DOTNET_EnableCET": "0"
+      },
+      "applicationUrl": "https://localhost:59052;http://localhost:59053"
+    }
+  }
+}
